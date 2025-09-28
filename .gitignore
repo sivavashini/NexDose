@@ -1,0 +1,17 @@
+# Global ignores
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.env
+.venv
+
+# Python venvs
+venv/
+DGT/venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Local results and artifacts
+result/
